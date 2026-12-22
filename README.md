@@ -62,8 +62,8 @@ These are support code imported by the chapters; there is nothing to do in them.
 - `lf/LF/CustomTactics.lean`: the `inversion` tactic and friends
 - `ts/TS/AttributeDecls.lean`, `ts/TS/StlcCommon.lean`: shared definitions for TS
 - `*/SFLCompat/`: compatibility shims for the book's Lean dialect
-- `hl/LF/`, `ts/LF/`: copies of LF chapters that the later volumes import.
-  These are separate from `lf/`, so proofs done there don't carry over.
+- `hl/LF/`, `ts/LF/`: copies of `CustomTactics.lean` and `Typeclasses.lean`
+  from LF, which the later volumes import. Nothing to fill in there.
 
 ## License
 
