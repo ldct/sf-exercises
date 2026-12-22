@@ -59,11 +59,13 @@ the number of `sorry`s to fill in.
 
 These are support code imported by the chapters; there is nothing to do in them.
 
-- `lf/LF/CustomTactics.lean`: the `inversion` tactic and friends
+- `lf/LF/CustomTactics.lean`: the `inversion` tactic and friends (its few
+  `sorry`s are tests of the tactic, not exercises)
 - `ts/TS/AttributeDecls.lean`, `ts/TS/StlcCommon.lean`: shared definitions for TS
 - `*/SFLCompat/`: compatibility shims for the book's Lean dialect
 - `hl/LF/`, `ts/LF/`: copies of `CustomTactics.lean` and `Typeclasses.lean`
-  from LF, which the later volumes import. Nothing to fill in there.
+  from LF, which the later volumes import. Do the Typeclasses exercises in
+  `lf/` and leave these copies alone.
 
 ## License
 
